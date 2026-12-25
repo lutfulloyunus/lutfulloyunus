@@ -16,7 +16,7 @@ Most of my work, including Fabriq and A1 Dealer, is in private repositories, and
 
 <a href="https://github.com/lutfulloyunus/savdo-agent">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
-    <img src="assets/agent-light.svg" width="100%" alt="How savdo-agent works: a lead agent splits a Telegram question between a sales agent and a stock agent, facts come from SQL, and a person approves every purchase.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+    <img src="assets/flow-light.svg" width="100%" alt="How savdo-agent works: a lead agent splits a Telegram question between a sales agent and a stock agent, facts come from SQL, and a person approves every purchase.">
   </picture>
 </a>
