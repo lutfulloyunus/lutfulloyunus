@@ -1,7 +1,7 @@
 <a href="https://lutfulloyunus.uz">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-    <img src="assets/terminal-light.svg" width="100%" alt="Lutfullo Yunusxo'jayev, software developer since 2022, deputy director at MUSTAFO SOFTWARE. Open to full-time, on-site work and relocation. Java, Spring Boot, C#, Android, Claude API, ESP32.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Lutfullo Yunusxo'jayev, software developer since 2022, deputy director at MUSTAFO SOFTWARE. Open to full-time, on-site work and relocation. Java, Spring Boot, C#, Android, Claude API, ESP32.">
   </picture>
 </a>
 
